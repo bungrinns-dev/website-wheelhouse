@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0C1017">
+  <meta name="description" content="Wheelhouse Marine Consultant — konsultan naval architecture & desain kapal premium: phinisi, luxury tourism vessel, liveaboard, dan yacht-style maritime project. Makassar, Indonesia.">
+  <title>Wheelhouse Marine Consultant — Warisan Maritim, Perspektif Baru</title>
+
+  <!-- ── FONTS (single load for whole site) ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- ── STYLES (order matters: tokens → base → components) ── -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+
+  <!-- page-level: custom cursor + hover-reveal overlays (hero) -->
+  <!-- page-level: projects magnetic cursor -->
+<!-- custom cursor -->
+<div class="cursor" id="cursor"><span class="cursor-label" id="curLabel">Buka &#8599;</span></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- preview seam -->
+
+<div class="hover-blueprint" id="hover-kontemporer">
+  <svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+    <!-- Geometric abstract rising from bottom -->
+    <g class="hover-el d1">
+      <polygon points="400,900 600,600 800,900" fill="none" stroke="rgba(29,95,212,0.25)" stroke-width="1"/>
+      <polygon points="600,900 800,600 1000,900" fill="none" stroke="rgba(29,95,212,0.2)" stroke-width="1"/>
+      <polygon points="200,900 500,500 800,900" fill="none" stroke="rgba(29,95,212,0.12)" stroke-width=".7"/>
+    </g>
+    <g class="hover-el d2">
+      <circle cx="800" cy="650" r="200" fill="none" stroke="rgba(29,95,212,0.15)" stroke-width="1"/>
+      <circle cx="800" cy="650" r="130" fill="none" stroke="rgba(29,95,212,0.2)" stroke-width=".8"/>
+      <circle cx="800" cy="650" r="60"  fill="none" stroke="rgba(29,95,212,0.28)" stroke-width=".6"/>
+    </g>
+    <g class="hover-el d3">
+      <line x1="0"    y1="700" x2="1600" y2="700" stroke="rgba(29,95,212,0.12)" stroke-width=".5"/>
+      <line x1="0"    y1="730" x2="1600" y2="730" stroke="rgba(29,95,212,0.08)" stroke-width=".5"/>
+      <line x1="200"  y1="900" x2="600"  y2="500" stroke="rgba(29,95,212,0.18)" stroke-width=".7"/>
+      <line x1="1000" y1="900" x2="1400" y2="500" stroke="rgba(29,95,212,0.18)" stroke-width=".7"/>
+      <line x1="600"  y1="900" x2="800"  y2="600" stroke="rgba(29,95,212,0.22)" stroke-width="1"/>
+    </g>
+    <g class="hover-el d4">
+      <!-- Diagonal grid pattern -->
+      <line x1="0"   y1="800" x2="400"  y2="500" stroke="rgba(77,139,232,0.1)" stroke-width=".5"/>
+      <line x1="200" y1="800" x2="600"  y2="500" stroke="rgba(77,139,232,0.1)" stroke-width=".5"/>
+      <line x1="600" y1="800" x2="1000" y2="500" stroke="rgba(77,139,232,0.1)" stroke-width=".5"/>
+      <line x1="900" y1="800" x2="1300" y2="500" stroke="rgba(77,139,232,0.1)" stroke-width=".5"/>
+      <line x1="1200" y1="800" x2="1600" y2="500" stroke="rgba(77,139,232,0.1)" stroke-width=".5"/>
+    </g>
+    <g class="hover-el d5">
+      <!-- Hexagonal motifs -->
+      <polygon points="780,450 810,450 825,477 810,504 780,504 765,477" fill="none" stroke="rgba(29,95,212,0.3)" stroke-width=".8"/>
+      <polygon points="740,490 770,490 785,517 770,544 740,544 725,517" fill="none" stroke="rgba(29,95,212,0.2)" stroke-width=".6"/>
+      <polygon points="820,490 850,490 865,517 850,544 820,544 805,517" fill="none" stroke="rgba(29,95,212,0.2)" stroke-width=".6"/>
+    </g>
+    <g class="hover-el d6">
+      <text x="800" y="870" text-anchor="middle" fill="rgba(29,95,212,0.25)" font-size="8" font-family="JetBrains Mono" letter-spacing="4">CONTEMPORARY DESIGN — FORM FOLLOWS FUNCTION</text>
+    </g>
+  </svg>
+</div>
+
+<!-- Naval calculation (for "presisi engineering") -->
+<div class="hover-blueprint" id="hover-presisi">
+  <svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+    <!-- Technical calculation grid rising from bottom -->
+    <g class="hover-el d1">
+      <!-- Precise grid -->
+      <line x1="0"    y1="500" x2="1600" y2="500" stroke="rgba(184,134,42,0.12)" stroke-width=".5"/>
+      <line x1="0"    y1="550" x2="1600" y2="550" stroke="rgba(184,134,42,0.08)" stroke-width=".5"/>
+      <line x1="0"    y1="600" x2="1600" y2="600" stroke="rgba(184,134,42,0.08)" stroke-width=".5"/>
+      <line x1="0"    y1="650" x2="1600" y2="650" stroke="rgba(184,134,42,0.12)" stroke-width=".5"/>
+      <line x1="0"    y1="700" x2="1600" y2="700" stroke="rgba(184,134,42,0.08)" stroke-width=".5"/>
+      <line x1="0"    y1="750" x2="1600" y2="750" stroke="rgba(184,134,42,0.08)" stroke-width=".5"/>
+      <line x1="0"    y1="800" x2="1600" y2="800" stroke="rgba(184,134,42,0.12)" stroke-width=".5"/>
+      <line x1="200"  y1="450" x2="200"  y2="900" stroke="rgba(184,134,42,0.08)" stroke-width=".5"/>
+      <line x1="400"  y1="450" x2="400"  y2="900" stroke="rgba(184,134,42,0.08)" stroke-width=".5"/>
+      <line x1="600"  y1="450" x2="600"  y2="900" stroke="rgba(184,134,42,0.08)" stroke-width=".5"/>
+      <line x1="800"  y1="450" x2="800"  y2="900" stroke="rgba(184,134,42,0.12)" stroke-width=".5"/>
+      <line x1="1000" y1="450" x2="1000" y2="900" stroke="rgba(184,134,42,0.08)" stroke-width=".5"/>
+      <line x1="1200" y1="450" x2="1200" y2="900" stroke="rgba(184,134,42,0.08)" stroke-width=".5"/>
+      <line x1="1400" y1="450" x2="1400" y2="900" stroke="rgba(184,134,42,0.08)" stroke-width=".5"/>
+    </g>
+    <g class="hover-el d2">
+      <!-- Stability curve (GZ curve-like) -->
+      <path d="M 200 800 C 300 780, 400 720, 500 660 C 600 600, 700 560, 800 550 C 900 540, 1000 560, 1100 600 C 1200 640, 1300 700, 1400 760" fill="none" stroke="rgba(184,134,42,0.55)" stroke-width="1.5"/>
+      <!-- Axis labels -->
+      <text x="810" y="843" text-anchor="middle" fill="rgba(184,134,42,0.5)" font-size="6" font-family="JetBrains Mono" letter-spacing="1">HEELING ANGLE (°)</text>
+      <text x="170" y="630" text-anchor="middle" fill="rgba(184,134,42,0.5)" font-size="6" font-family="JetBrains Mono" letter-spacing="1" transform="rotate(-90 170 630)">GZ (m)</text>
+      <!-- Zero line -->
+      <line x1="200" y1="800" x2="1450" y2="800" stroke="rgba(184,134,42,0.3)" stroke-width=".8"/>
+      <line x1="200" y1="450" x2="200"  y2="820" stroke="rgba(184,134,42,0.3)" stroke-width=".8"/>
+    </g>
+    <g class="hover-el d3">
+      <!-- Tick marks -->
+      <line x1="400"  y1="795" x2="400"  y2="805" stroke="rgba(184,134,42,0.4)" stroke-width=".6"/>
+      <line x1="600"  y1="795" x2="600"  y2="805" stroke="rgba(184,134,42,0.4)" stroke-width=".6"/>
+      <line x1="800"  y1="795" x2="800"  y2="805" stroke="rgba(184,134,42,0.4)" stroke-width=".6"/>
+      <line x1="1000" y1="795" x2="1000" y2="805" stroke="rgba(184,134,42,0.4)" stroke-width=".6"/>
+      <line x1="1200" y1="795" x2="1200" y2="805" stroke="rgba(184,134,42,0.4)" stroke-width=".6"/>
+      <line x1="1400" y1="795" x2="1400" y2="805" stroke="rgba(184,134,42,0.4)" stroke-width=".6"/>
+      <text x="400"  y="818" text-anchor="middle" fill="rgba(184,134,42,0.45)" font-size="6" font-family="JetBrains Mono">10</text>
+      <text x="600"  y="818" text-anchor="middle" fill="rgba(184,134,42,0.45)" font-size="6" font-family="JetBrains Mono">20</text>
+      <text x="800"  y="818" text-anchor="middle" fill="rgba(184,134,42,0.45)" font-size="6" font-family="JetBrains Mono">30</text>
+      <text x="1000" y="818" text-anchor="middle" fill="rgba(184,134,42,0.45)" font-size="6" font-family="JetBrains Mono">40</text>
+      <text x="1200" y="818" text-anchor="middle" fill="rgba(184,134,42,0.45)" font-size="6" font-family="JetBrains Mono">50</text>
+      <text x="1400" y="818" text-anchor="middle" fill="rgba(184,134,42,0.45)" font-size="6" font-family="JetBrains Mono">60</text>
+    </g>
+    <g class="hover-el d4">
+      <!-- Calculation annotations -->
+      <text x="580" y="545" fill="rgba(184,134,42,0.55)" font-size="7" font-family="JetBrains Mono">GM = 1.24 m</text>
+      <text x="820" y="535" fill="rgba(184,134,42,0.5)" font-size="7" font-family="JetBrains Mono">GZ max = 0.82 m</text>
+      <line x1="800" y1="550" x2="800" y2="800" stroke="rgba(184,134,42,0.2)" stroke-width=".5" stroke-dasharray="3 3"/>
+      <text x="820" y="680" fill="rgba(184,134,42,0.4)" font-size="6" font-family="JetBrains Mono">θ = 30°</text>
+    </g>
+    <g class="hover-el d5">
+      <!-- Data table top-right -->
+      <rect x="1050" y="470" width="240" height="90" fill="rgba(245,242,236,0.5)" stroke="rgba(184,134,42,0.3)" stroke-width=".5"/>
+      <text x="1170" y="484" text-anchor="middle" fill="rgba(184,134,42,0.7)" font-size="6" font-family="JetBrains Mono" letter-spacing="1">STABILITY DATA</text>
+      <line x1="1050" y1="488" x2="1290" y2="488" stroke="rgba(184,134,42,0.3)" stroke-width=".5"/>
+      <text x="1060" y="500" fill="rgba(90,82,72,0.7)" font-size="5.5" font-family="JetBrains Mono">LOA        50.0 m</text>
+      <text x="1060" y="512" fill="rgba(90,82,72,0.7)" font-size="5.5" font-family="JetBrains Mono">B          9.8 m</text>
+      <text x="1060" y="524" fill="rgba(90,82,72,0.7)" font-size="5.5" font-family="JetBrains Mono">T          2.1 m</text>
+      <text x="1060" y="536" fill="rgba(90,82,72,0.7)" font-size="5.5" font-family="JetBrains Mono">KG         4.2 m</text>
+      <text x="1060" y="548" fill="rgba(90,82,72,0.7)" font-size="5.5" font-family="JetBrains Mono">GM         1.24 m</text>
+    </g>
+    <g class="hover-el d6">
+      <text x="800" y="870" text-anchor="middle" fill="rgba(184,134,42,0.25)" font-size="8" font-family="JetBrains Mono" letter-spacing="4">PRECISION ENGINEERING — STABILITY ANALYSIS</text>
+    </g>
+  </svg>
+</div>
+
+<!-- NAV FULL -->
+
+  <!-- ── GLOBAL NAV (full + mini) ── -->
+  <nav id="nav-full" class="on-light">
+    <a class="nav-logo" href="#hero" aria-label="Wheelhouse — beranda">
+      <div class="logo-mark">
+        <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 8 L14 32 L20 18 L26 32 L36 8 L31 8 L24 24 L20 12 L16 24 L9 8 Z" />
+        </svg>
+      </div>
+    </a>
+    <ul class="nav-mid">
+      <li><a href="#services">Layanan</a></li>
+      <li><a href="#projects">Portofolio</a></li>
+      <li><a href="#positioning">Proses</a></li>
+      <li><a href="about.html">Tentang</a></li>
+    </ul>
+    <div class="nav-end">
+      <a href="#footer" class="nav-link">Kontak</a>
+      <button class="nav-btn" onclick="location.hash='#trust-cta'">Mulai Proyek →</button>
+    </div>
+  </nav>
+
+  <div id="nav-mini" class="on-light">
+    <a class="nav-logo" href="#hero" aria-label="Wheelhouse — beranda">
+      <div class="logo-mark">
+        <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 8 L14 32 L20 18 L26 32 L36 8 L31 8 L24 24 L20 12 L16 24 L9 8 Z" />
+        </svg>
+      </div>
+    </a>
+    <div class="nav-ham" id="nav-ham" role="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></div>
+  </div>
+
+  <nav class="nav-menu on-light" id="nav-menu" aria-label="Menu utama">
+    <a href="#services">Layanan</a>
+    <a href="#projects">Portofolio</a>
+    <a href="#positioning">Proses</a>
+    <a href="about.html">Tentang</a>
+    <a href="#footer">Kontak</a>
+    <a href="#trust-cta">Mulai Proyek →</a>
+  </nav>
+
+
+  <main id="top">
+
+    <!-- ① HERO · light ───────────────────────────────────────
+         source: hero-v11.html
+         video bg (assets/video/hero.mp4) goes in <body>, NOT #hero -->
+    <section id="hero" class="ctx-light">
+
+      <!-- PHINISI LINES PLAN -->
+      <div class="blueprint">
+        <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+
+          <!-- LAYER 1: Static frame -->
+          <g class="parallax-layer" data-depth="0.6">
+            <g class="bp-corner">
+              <path d="M 20 60 L 20 20 L 60 20"/>
+              <path d="M 1540 20 L 1580 20 L 1580 60"/>
+              <path d="M 20 840 L 20 880 L 60 880"/>
+              <path d="M 1540 880 L 1580 880 L 1580 840"/>
+            </g>
+            <g class="wave-drift-1">
+              <path class="bp-wave" d="M -50 380 Q 200 372, 400 380 T 800 380 T 1200 380 T 1650 380"/>
+              <path class="bp-wave" d="M -50 410 Q 250 402, 500 410 T 1000 410 T 1500 410 T 1700 410" style="opacity:.7"/>
+            </g>
+            <g class="wave-drift-2">
+              <path class="bp-wave" d="M -50 440 Q 200 432, 450 440 T 900 440 T 1350 440 T 1700 440" style="opacity:.6"/>
+              <path class="bp-wave" d="M -50 470 Q 300 462, 600 470 T 1100 470 T 1600 470" style="opacity:.5"/>
+            </g>
+            <g class="bp-section-view" transform="translate(80,420)">
+              <path class="bp-body-line" d="M 0 0 C 0 25, 5 50, 25 55 L 65 55 C 85 50, 90 25, 90 0"/>
+              <line class="bp-body-line" x1="0" y1="0" x2="90" y2="0" style="opacity:.5"/>
+              <line class="bp-body-line" x1="45" y1="-5" x2="45" y2="60" style="stroke-dasharray:3 3;opacity:.4"/>
+              <line stroke="rgba(184,134,42,.5)" stroke-width=".7" x1="-5" y1="20" x2="95" y2="20"/>
+              <text class="bp-coord-text" x="45" y="78" text-anchor="middle" style="opacity:1;animation:none">BODY PLAN</text>
+              <text class="bp-coord-text" x="45" y="-12" text-anchor="middle" style="opacity:1;animation:none;font-size:5px">SECTION A-A</text>
+            </g>
+            <g class="bp-crosshair">
+              <line x1="780" y1="450" x2="820" y2="450"/>
+              <line x1="800" y1="430" x2="800" y2="470"/>
+              <circle cx="800" cy="450" r="6" fill="none" stroke="rgba(184,134,42,.2)" stroke-width=".5"/>
+            </g>
+          </g>
+
+          <!-- LAYER 2: Hull + sailing -->
+          <g class="parallax-layer" data-depth="1">
+            <g class="sailing-motion">
+              <path class="bp-sheer" d="M 240 645 C 350 638, 600 630, 900 628 C 1100 628, 1280 632, 1360 625 Q 1420 615, 1450 580 L 1465 540"/>
+              <path class="bp-bow"   d="M 1465 540 C 1450 590, 1430 640, 1395 690"/>
+              <path class="bp-keel"  d="M 240 700 C 320 740, 600 760, 900 762 C 1100 762, 1280 745, 1395 690"/>
+              <path class="bp-stern" d="M 240 645 C 235 670, 235 690, 240 700"/>
+              <path class="bp-bowsprit" d="M 1465 540 L 1565 525"/>
+              <path class="bp-wl delay-1" d="M 240 670 C 350 665, 700 662, 1100 663 C 1280 663, 1380 660, 1430 645"/>
+              <path class="bp-wl delay-2" d="M 240 720 C 350 735, 700 745, 1100 745 C 1280 743, 1380 735, 1410 715"/>
+              <path class="bp-wl delay-3" d="M 245 745 C 400 758, 800 760, 1200 757 C 1320 755, 1380 745, 1395 720"/>
+              <line class="bp-station s1" x1="350"  y1="640" x2="350"  y2="752"/>
+              <line class="bp-station s2" x1="500"  y1="633" x2="500"  y2="760"/>
+              <line class="bp-station s3" x1="650"  y1="630" x2="650"  y2="762"/>
+              <line class="bp-station s4" x1="800"  y1="628" x2="800"  y2="763"/>
+              <line class="bp-station s5" x1="950"  y1="628" x2="950"  y2="762"/>
+              <line class="bp-station s6" x1="1100" y1="628" x2="1100" y2="762"/>
+              <line class="bp-station s7" x1="1250" y1="632" x2="1250" y2="755"/>
+              <line class="bp-station s8" x1="1350" y1="630" x2="1350" y2="730"/>
+              <text class="bp-station-label" x="350"  y="775" text-anchor="middle">0</text>
+              <text class="bp-station-label" x="500"  y="775" text-anchor="middle">2</text>
+              <text class="bp-station-label" x="650"  y="775" text-anchor="middle">4</text>
+              <text class="bp-station-label" x="800"  y="775" text-anchor="middle">6</text>
+              <text class="bp-station-label" x="950"  y="775" text-anchor="middle">8</text>
+              <text class="bp-station-label" x="1100" y="775" text-anchor="middle">10</text>
+              <text class="bp-station-label" x="1250" y="775" text-anchor="middle">12</text>
+              <text class="bp-station-label" x="1350" y="775" text-anchor="middle">14</text>
+              <line class="bp-mast" x1="700"  y1="628" x2="700"  y2="430"/>
+              <line class="bp-mast" x1="1050" y1="628" x2="1050" y2="395"/>
+              <g class="bp-mast-top">
+                <circle cx="700"  cy="430" r="2.5" fill="none"/>
+                <line x1="685" y1="430" x2="715" y2="430"/>
+                <circle cx="1050" cy="395" r="2.5" fill="none"/>
+                <line x1="1035" y1="395" x2="1065" y2="395"/>
+              </g>
+            </g>
+          </g>
+
+          <!-- LAYER 3: DWL + depth -->
+          <g class="parallax-layer" data-depth="1.4">
+            <g class="dwl-bobbing">
+              <line class="bp-dwl" x1="240" y1="695" x2="1395" y2="695"/>
+              <line class="bp-dwl-pulse" x1="240" y1="695" x2="1395" y2="695"/>
+            </g>
+            <path class="bp-depth" d="M 240 790 C 400 798, 800 802, 1200 800 C 1320 798, 1380 793, 1410 790"/>
+            <path class="bp-depth" d="M 240 815 C 400 822, 800 826, 1200 824 C 1320 821, 1380 817, 1410 815"/>
+            <path class="bp-depth" d="M 240 838 C 400 843, 800 845, 1200 843 C 1320 840, 1380 837, 1410 837"/>
+          </g>
+
+          <!-- LAYER 4: Compass + title -->
+          <g class="parallax-layer" data-depth="2.5">
+            <g class="bp-compass" transform="translate(1500,80)">
+              <circle class="bp-compass-circle" cx="0" cy="0" r="38"/>
+              <circle class="bp-compass-circle" cx="0" cy="0" r="28" style="opacity:.5"/>
+              <line class="bp-compass-line" x1="0" y1="-44" x2="0" y2="-32"/>
+              <line class="bp-compass-line" x1="0" y1="32"  x2="0" y2="44"/>
+              <line class="bp-compass-line" x1="-44" y1="0" x2="-32" y2="0"/>
+              <line class="bp-compass-line" x1="32"  y1="0" x2="44"  y2="0"/>
+              <text class="bp-compass-n" x="0" y="-50" text-anchor="middle">N</text>
+              <circle class="bp-heartbeat" cx="0" cy="0" r="2"/>
+            </g>
+            <text class="bp-coord-text" x="80" y="510">PHINISI PROFILE</text>
+            <line class="bp-tick" x1="80" y1="518" x2="200" y2="518"/>
+            <text class="bp-coord-text" x="80" y="533">LOA 50.0 M</text>
+            <text class="bp-coord-text" x="80" y="548">05° 08' S — 119° 25' E</text>
+            <text class="bp-coord-text" x="80" y="100">SCALE 1:200</text>
+            <line class="bp-tick" x1="80" y1="108"  x2="180" y2="108"/>
+            <line class="bp-tick" x1="80" y1="105"  x2="80"  y2="111"/>
+            <line class="bp-tick" x1="130" y1="105" x2="130" y2="111"/>
+            <line class="bp-tick" x1="180" y1="105" x2="180" y2="111"/>
+            <g>
+              <line class="bp-dim" x1="240" y1="855" x2="1465" y2="855"/>
+              <line class="bp-dim" x1="240" y1="855" x2="252" y2="848"/>
+              <line class="bp-dim" x1="240" y1="855" x2="252" y2="862"/>
+              <line class="bp-dim" x1="1465" y1="855" x2="1453" y2="848"/>
+              <line class="bp-dim" x1="1465" y1="855" x2="1453" y2="862"/>
+              <line class="bp-dim" x1="240"  y1="710" x2="240"  y2="865"/>
+              <line class="bp-dim" x1="1465" y1="545" x2="1465" y2="865"/>
+              <rect x="780" y="848" width="60" height="14" fill="#F5F2EC" opacity=".9"/>
+              <text class="bp-dim-text" x="810" y="858" text-anchor="middle">LOA 50.0 M</text>
+            </g>
+          </g>
+
+        </svg>
+      </div>
+
+      <!-- OVERLAY -->
+      <div class="hero-overlay"></div>
+
+      <!-- CONTENT -->
+      <div class="hero-center">
+        <p class="hero-sup">Naval Architecture &amp; Design Consultancy</p>
+
+        <h1 class="hero-hl" id="hero-hl">
+          <!-- Typed word by word via JS -->
+        </h1>
+
+        <p class="hero-sub" id="hero-sub">
+          Menerjemahkan warisan maritim Indonesia ke dalam <span class="kw-bold kw-1" id="kw-kontemporer">DESAIN KONTEMPORER</span> dan <span class="kw-bold kw-2" id="kw-presisi">PRESISI ENGINEERING</span>
+          untuk menghadirkan kapal yang berkelas, fungsional, dan dirancang untuk masa depan
+        </p>
+      </div>
+
+      <!-- LIVE STATUS -->
+      <div class="live-status">
+        <span class="live-dot"></span>
+        <span class="live-clock-label">MAKASSAR</span>
+        <span class="live-sep"></span>
+        <span class="live-clock" id="clock">--:--:--</span>
+        <span class="live-clock-label">WITA</span>
+      </div>
+
+      <!-- CLIENT TICKER -->
+      <div class="client-ticker" id="client-ticker">
+        <div class="client-track">
+          <span class="client-item">Panda Liveaboard</span>
+          <span class="client-item">Oracle Yacht</span>
+          <span class="client-item">Neomi Cruise</span>
+          <span class="client-item">Indo Seamore</span>
+          <span class="client-item">Pelita Arunika</span>
+          <span class="client-item">Dr. Lie Dharmawan</span>
+          <span class="client-item">PT. BNM</span>
+          <span class="client-item">Kementerian Perhubungan</span>
+          <span class="client-item">Dinas Perikanan Wakatobi</span>
+          <span class="client-item">DKP Sulsel</span>
+          <span class="client-item">Pemkab Bulukumba</span>
+          <span class="client-item">Doctor Share</span>
+          <span class="client-item">Panda Liveaboard</span>
+          <span class="client-item">Oracle Yacht</span>
+          <span class="client-item">Neomi Cruise</span>
+          <span class="client-item">Indo Seamore</span>
+          <span class="client-item">Pelita Arunika</span>
+          <span class="client-item">Dr. Lie Dharmawan</span>
+          <span class="client-item">PT. BNM</span>
+          <span class="client-item">Kementerian Perhubungan</span>
+          <span class="client-item">Dinas Perikanan Wakatobi</span>
+          <span class="client-item">DKP Sulsel</span>
+          <span class="client-item">Pemkab Bulukumba</span>
+          <span class="client-item">Doctor Share</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ZOOM OVERLAY (for scroll transition) -->
+
+    <!-- seam: hero → positioning -->
+
+    <!-- ② BRAND POSITIONING · dark (helm/dial, 5 pillar) ───────
+         source: section-2-hz10.html  (rename #s2 → #positioning) -->
+    <section id="positioning" class="ctx-dark">
+      <div id="s2">
+        <div id="s2-pin">
+
+          <div id="s2-head">
+            <div class="s2-head-tag">Pendekatan Kami</div>
+            <div class="s2-head-title">Lebih dari Sekadar Desain Kapal</div>
+          </div>
+
+          <!-- LEFT 35% dark -->
+          <div id="s2-left">
+            <div class="bp-layer">
+              <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+                <g class="sailing-motion">
+                  <path class="bp-sheer"    d="M 240 645 C 350 638,600 630,900 628 C 1100 628,1280 632,1360 625 Q 1420 615,1450 580 L 1465 540"/>
+                  <path class="bp-bow"      d="M 1465 540 C 1450 590,1430 640,1395 690"/>
+                  <path class="bp-keel"     d="M 240 700 C 320 740,600 760,900 762 C 1100 762,1280 745,1395 690"/>
+                  <path class="bp-stern"    d="M 240 645 C 235 670,235 690,240 700"/>
+                  <path class="bp-bowsprit" d="M 1465 540 L 1565 525"/>
+                  <path class="bp-wl"       d="M 240 670 C 350 665,700 662,1100 663 C 1280 663,1380 660,1430 645"/>
+                  <path class="bp-wl"       d="M 240 720 C 350 735,700 745,1100 745 C 1280 743,1380 735,1410 715"/>
+                  <line class="bp-station"  x1="500" y1="633" x2="500" y2="760"/>
+                  <line class="bp-station"  x1="800" y1="628" x2="800" y2="763"/>
+                  <line class="bp-station"  x1="1100" y1="628" x2="1100" y2="762"/>
+                  <line class="bp-mast"     x1="700" y1="628" x2="700" y2="430"/>
+                  <line class="bp-mast"     x1="1050" y1="628" x2="1050" y2="395"/>
+                </g>
+                <line class="bp-dwl" x1="240" y1="695" x2="1465" y2="695"/>
+              </svg>
+            </div>
+
+            <div class="s2-left-body">
+              <p class="s2-narasi" id="narasi">Sebuah kapal yang baik tidak hanya indah dilihat, tetapi juga aman dioperasikan, efisien dibangun, dan mampu memberikan nilai jangka panjang.</p>
+
+              <div class="helm-host" id="helm-host">
+                <div class="helm-wrap">
+                  <!-- ═══ REDESIGNED HELM — 5 spoke, reference style ═══
+                       ViewBox 320×320, CX=160 CY=160
+                       R_RIM_OUT=132, R_RIM_IN=112 (thick rim band between)
+                       R_SPOKE_OUT=112, R_HUB=38
+                       R_GRIP_SHAFT_END=150, R_GRIP_KNOB=158
+                       5 spokes @ -90,-18,54,126,198
+                  -->
+                  <svg class="helm-svg" id="helm-svg" viewBox="0 0 320 320">
+                    <!-- thick rim band: outer + inner stroke + faint gap fill -->
+                    <circle class="rim-gap"   cx="160" cy="160" r="122"/>
+                    <circle class="rim-outer" cx="160" cy="160" r="132"/>
+                    <circle class="rim-inner" cx="160" cy="160" r="112"/>
+
+                    <!-- SPOKES (hub r=38 → inner rim r=112)
+                         0 -90: hub(160,122) rim(160,48)
+                         1 -18: hub(196.1,148.3) rim(266.5,125.4)
+                         2  54: hub(182.3,190.7) rim(225.8,250.6)
+                         3 126: hub(137.7,190.7) rim(94.2,250.6)
+                         4 198: hub(123.9,148.3) rim(53.5,125.4) -->
+                    <line class="sp" id="sp0" x1="160" y1="122" x2="160" y2="48"/>
+                    <line class="sp" id="sp1" x1="196" y1="148" x2="267" y2="125"/>
+                    <line class="sp" id="sp2" x1="182" y1="191" x2="226" y2="251"/>
+                    <line class="sp" id="sp3" x1="138" y1="191" x2="94"  y2="251"/>
+                    <line class="sp" id="sp4" x1="124" y1="148" x2="54"  y2="125"/>
+
+                    <!-- GRIP HANDLES — shaft pokes beyond rim + rounded knob
+                         tip on r=132 then knob at r=152
+                         0 -90: rim(160,28) knob(160,18)... use along-spoke direction
+                         We compute: shaft from r=132 to r=148, knob at r=156 -->
+                    <!-- 0 top -->
+                    <g class="grip-g" id="grip0">
+                      <line class="grip-shaft" x1="160" y1="34" x2="160" y2="20" stroke="rgba(238,232,213,.2)" stroke-width="6"/>
+                      <circle class="grip-knob" cx="160" cy="12" r="10"/>
+                    </g>
+                    <!-- 1 -18° dir(cos-18,sin-18)=(.951,-.309) r=132→(285.5,119.2) r=156→(308.4,111.8) -->
+                    <g class="grip-g" id="grip1">
+                      <line class="grip-shaft" x1="286" y1="119" x2="298" y2="115" stroke="rgba(238,232,213,.2)" stroke-width="6"/>
+                      <circle class="grip-knob" cx="306" cy="112" r="10"/>
+                    </g>
+                    <!-- 2 54° dir(.588,.809) r=132→(237.6,266.8) r=156→(251.7,286.2) -->
+                    <g class="grip-g" id="grip2">
+                      <line class="grip-shaft" x1="238" y1="267" x2="246" y2="278" stroke="rgba(238,232,213,.2)" stroke-width="6"/>
+                      <circle class="grip-knob" cx="252" cy="287" r="10"/>
+                    </g>
+                    <!-- 3 126° dir(-.588,.809) r=132→(82.4,266.8) r=156→(68.3,286.2) -->
+                    <g class="grip-g" id="grip3">
+                      <line class="grip-shaft" x1="82" y1="267" x2="74" y2="278" stroke="rgba(238,232,213,.2)" stroke-width="6"/>
+                      <circle class="grip-knob" cx="68" cy="287" r="10"/>
+                    </g>
+                    <!-- 4 198° dir(-.951,-.309) r=132→(34.5,119.2) r=156→(11.6,111.8) -->
+                    <g class="grip-g" id="grip4">
+                      <line class="grip-shaft" x1="34" y1="119" x2="22" y2="115" stroke="rgba(238,232,213,.2)" stroke-width="6"/>
+                      <circle class="grip-knob" cx="14" cy="112" r="10"/>
+                    </g>
+
+                    <!-- HUB concentric -->
+                    <circle class="hub-ring-1" cx="160" cy="160" r="38"/>
+                    <circle class="hub-ring-2" cx="160" cy="160" r="28"/>
+                    <circle class="hub-ring-3" cx="160" cy="160" r="16"/>
+                    <circle class="hub-core"   cx="160" cy="160" r="5"/>
+                    <!-- spoke sockets on hub (small radial ticks) -->
+                    <g stroke="rgba(201,168,76,.3)" stroke-width="1.5" stroke-linecap="round">
+                      <line x1="160" y1="124" x2="160" y2="130"/>
+                      <line x1="194" y1="149" x2="189" y2="151"/>
+                      <line x1="181" y1="189" x2="177" y2="186"/>
+                      <line x1="139" y1="189" x2="143" y2="186"/>
+                      <line x1="126" y1="149" x2="131" y2="151"/>
+                    </g>
+                  </svg>
+                </div>
+                <div class="kw-layer" id="kw-layer">
+                  <span class="kw lit" id="kw0">Estetika</span>
+                  <span class="kw" id="kw1">Efisiensi</span>
+                  <span class="kw" id="kw2">Regulasi</span>
+                  <span class="kw" id="kw3">Investasi</span>
+                  <span class="kw" id="kw4">Konstruksi</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="s2-corner">Pendekatan Kami</div>
+          </div>
+
+          <!-- RIGHT 65% blue -->
+          <div id="s2-right">
+            <div id="s2-track">
+              <div class="s2-block" id="blk-0">
+                <div class="blk-img-wrap"><div class="blk-img"><span class="blk-lbl">Estetika<br>Visual Design</span></div></div>
+                <div class="blk-meta"><span class="blk-num">01 / 05</span><div class="blk-pips"><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
+                <h3 class="blk-title">Estetika — Desain yang Mencerminkan Identitas</h3>
+                <p class="blk-desc">Setiap garis lambung dan detail eksterior dirancang untuk menghadirkan tampilan premium yang memorable — mencerminkan karakter dan nilai pemilik kapal secara autentik dalam setiap perjalanan.</p>
+              </div>
+              <div class="s2-block" id="blk-1">
+                <div class="blk-img-wrap"><div class="blk-img"><span class="blk-lbl">Efisiensi<br>Hull Performance</span></div></div>
+                <div class="blk-meta"><span class="blk-num">02 / 05</span><div class="blk-pips"><span></span><span class="on"></span><span></span><span></span><span></span></div></div>
+                <h3 class="blk-title">Efisiensi — Performa Optimal di Setiap Kondisi</h3>
+                <p class="blk-desc">Optimasi hull form dan layout memastikan efisiensi konsumsi bahan bakar, kenyamanan penumpang, dan performa navigasi yang andal — menekan biaya operasional sepanjang umur kapal.</p>
+              </div>
+              <div class="s2-block" id="blk-2">
+                <div class="blk-img-wrap"><div class="blk-img"><span class="blk-lbl">Regulasi<br>BKI · Kemenhub</span></div></div>
+                <div class="blk-meta"><span class="blk-num">03 / 05</span><div class="blk-pips"><span></span><span></span><span class="on"></span><span></span><span></span></div></div>
+                <h3 class="blk-title">Regulasi — Selaras Standar BKI &amp; Kemenhub</h3>
+                <p class="blk-desc">Setiap desain mempertimbangkan persyaratan BKI, Kemenhub, dan regulasi maritim Indonesia — memastikan kelayakan pelayaran dan proses sertifikasi yang lancar tanpa hambatan.</p>
+              </div>
+              <div class="s2-block" id="blk-3">
+                <div class="blk-img-wrap"><div class="blk-img"><span class="blk-lbl">Investasi<br>Asset Value</span></div></div>
+                <div class="blk-meta"><span class="blk-num">04 / 05</span><div class="blk-pips"><span></span><span></span><span></span><span class="on"></span><span></span></div></div>
+                <h3 class="blk-title">Investasi — Aset Bisnis Jangka Panjang</h3>
+                <p class="blk-desc">Kami merancang kapal sebagai instrumen bisnis — mempertimbangkan potensi revenue, efisiensi operasional, dan nilai resale sebagai bagian integral dari strategi desain sejak awal.</p>
+              </div>
+              <div class="s2-block" id="blk-4">
+                <div class="blk-img-wrap"><div class="blk-img"><span class="blk-lbl">Konstruksi<br>Build-Ready Docs</span></div></div>
+                <div class="blk-meta"><span class="blk-num">05 / 05</span><div class="blk-pips"><span></span><span></span><span></span><span></span><span class="on"></span></div></div>
+                <h3 class="blk-title">Konstruksi — Siap untuk Galangan</h3>
+                <p class="blk-desc">Dokumentasi teknis yang lengkap, akurat, dan realistis — memastikan proses pembangunan di galangan berjalan lancar, efisien, dan sesuai target biaya serta jadwal yang direncanakan.</p>
+              </div>
+            </div>
+
+            <!-- INTRO FULL PHOTO (fades/wipes away on first scroll) -->
+            <div id="intro-photo">
+              <div class="ip-lbl">Wheelhouse Marine<br>Phinisi · Liveaboard · Tourism Vessel</div>
+              <div class="ip-corner">Geser untuk menjelajah</div>
+            </div>
+
+            <div id="s2-prog"></div>
+            <div class="h-hint">Scroll
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- seam: .s2-tail / .bridge  (owned by S3) -->
+
+    <!-- ③ SERVICES · light (tabbed, 5 panel) ──────────────────
+         source: section-3-servicess.html  (.s3 → #services) -->
+    <!-- simulate end of Section 2 + transition bridge (preview only) -->
+    <div class="s2-tail"></div>
+    <div class="seam-23"></div>
+
+    <!-- ── SECTION 3 ── -->
+    <section id="services" class="s3 ctx-light">
+      <div class="s3-inner" id="s3-inner">
+
+        <span class="s3-tag">Layanan</span>
+        <h2 class="s3-head">Layanan Konsultansi <span class="out">Spesialis</span></h2>
+        <p class="s3-intro">Konsultansi naval architecture dan pengembangan desain kapal secara menyeluruh untuk proyek maritim premium — dari konsep hingga kesiapan konstruksi.</p>
+
+        <div class="s3-list" id="s3-list">
+
+          <!-- 01 -->
+          <a class="s3-row" href="#" data-i="0">
+            <span class="s3-num">01</span>
+            <div class="s3-main">
+              <h3 class="s3-title">Desain Phinisi &amp; Kapal Kayu</h3>
+              <p class="s3-desc">Desain kapal berbasis karakter maritim Indonesia dengan standar operasional modern, kenyamanan pengguna, dan kekuatan struktur.</p>
+            </div>
+            <div class="s3-tags"><span>Lines Plan</span><i></i><span>Konstruksi Kayu</span><i></i><span>Stabilitas</span></div>
+            <span class="s3-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19L19 5M19 5H8M19 5V16"/></svg></span>
+          </a>
+
+          <!-- 02 -->
+          <a class="s3-row" href="#" data-i="1">
+            <span class="s3-num">02</span>
+            <div class="s3-main">
+              <h3 class="s3-title">Kapal Wisata Premium</h3>
+              <p class="s3-desc">Perencanaan kapal wisata untuk charter, hospitality laut, liveaboard, diving, dan pengalaman wisata maritim eksklusif.</p>
+            </div>
+            <div class="s3-tags"><span>Charter Layout</span><i></i><span>Liveaboard</span><i></i><span>Hospitality</span></div>
+            <span class="s3-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19L19 5M19 5H8M19 5V16"/></svg></span>
+          </a>
+
+          <!-- 03 -->
+          <a class="s3-row" href="#" data-i="2">
+            <span class="s3-num">03</span>
+            <div class="s3-main">
+              <h3 class="s3-title">Desain Bergaya Yacht</h3>
+              <p class="s3-desc">Perancangan eksterior dan tata ruang dengan pendekatan modern, elegan, fungsional, dan berorientasi pada pengalaman pengguna.</p>
+            </div>
+            <div class="s3-tags"><span>Eksterior</span><i></i><span>Interior</span><i></i><span>Tata Ruang</span></div>
+            <span class="s3-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19L19 5M19 5H8M19 5V16"/></svg></span>
+          </a>
+
+          <!-- 04 -->
+          <a class="s3-row" href="#" data-i="3">
+            <span class="s3-num">04</span>
+            <div class="s3-main">
+              <h3 class="s3-title">Naval Architecture</h3>
+              <p class="s3-desc">Perhitungan teknis, optimasi hull, analisis stabilitas, dan engineering untuk mendukung pembangunan kapal yang aman dan efisien.</p>
+            </div>
+            <div class="s3-tags"><span>Hull Optimization</span><i></i><span>Analisis Stabilitas</span><i></i><span>Struktur</span></div>
+            <span class="s3-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19L19 5M19 5H8M19 5V16"/></svg></span>
+          </a>
+
+          <!-- 05 -->
+          <a class="s3-row" href="#" data-i="4">
+            <span class="s3-num">05</span>
+            <div class="s3-main">
+              <h3 class="s3-title">Konsultasi Teknis Maritim</h3>
+              <p class="s3-desc">Pendampingan profesional bagi owner, investor, operator, maupun galangan dalam proses perencanaan dan pengembangan proyek kapal.</p>
+            </div>
+            <div class="s3-tags"><span>Owner</span><i></i><span>Galangan</span><i></i><span>Regulasi BKI</span></div>
+            <span class="s3-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 19L19 5M19 5H8M19 5V16"/></svg></span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- spacer to show section end -->
+    <div style="height:50vh;background:var(--c-light-bg);display:flex;align-items:center;justify-content:center">
+      <p style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--c-light-muted)">— section 4 · featured projects —</p>
+    </div>
+
+    <!-- CURSOR PREVIEW -->
+    <div id="s3-preview" aria-hidden="true">
+      <div class="pv-stage">
+        <!-- 01 Phinisi -->
+        <div class="pv-art" data-i="0">
+          <svg viewBox="0 0 300 200">
+            <line class="wl" x1="22" y1="150" x2="278" y2="150"/>
+            <path d="M48 138 Q150 162 258 132 L244 118 Q150 138 64 118 Z"/>
+            <line x1="112" y1="124" x2="102" y2="42"/>
+            <line x1="180" y1="126" x2="192" y2="36"/>
+            <path class="sail" d="M103 48 L103 120 L156 116 Z"/>
+            <path class="sail" d="M191 40 L191 124 L244 120 Z"/>
+            <line x1="64" y1="118" x2="26" y2="100"/>
+            <line x1="26" y1="100" x2="48" y2="116"/>
+          </svg>
+        </div>
+        <!-- 02 Liveaboard -->
+        <div class="pv-art" data-i="1">
+          <svg viewBox="0 0 300 200">
+            <line class="wl" x1="22" y1="150" x2="278" y2="150"/>
+            <path d="M34 134 Q150 156 268 130 L258 116 L46 116 Z"/>
+            <path d="M64 116 L246 116 L240 92 L74 92 Z"/>
+            <path d="M92 92 L222 92 L218 72 L100 72 Z"/>
+            <path d="M150 72 L196 72 L194 56 L152 56 Z"/>
+            <line x1="84" y1="104" x2="232" y2="104" class="faint"/>
+            <line x1="112" y1="82" x2="210" y2="82" class="faint"/>
+          </svg>
+        </div>
+        <!-- 03 Yacht -->
+        <div class="pv-art" data-i="2">
+          <svg viewBox="0 0 300 200">
+            <line class="wl" x1="22" y1="150" x2="278" y2="150"/>
+            <path d="M30 132 Q150 150 276 122 L250 110 L60 110 Z"/>
+            <path d="M88 110 L214 110 L196 82 L150 76 L116 88 Z"/>
+            <path d="M120 88 L188 84 L182 100 L122 100 Z" class="faint"/>
+            <line x1="214" y1="110" x2="240" y2="92"/>
+          </svg>
+        </div>
+        <!-- 04 Naval Architecture / body plan -->
+        <div class="pv-art" data-i="3">
+          <svg viewBox="0 0 300 200">
+            <line x1="150" y1="34" x2="150" y2="168"/>
+            <line class="faint" x1="60" y1="168" x2="240" y2="168"/>
+            <path d="M150 40 C112 56 100 110 124 166"/>
+            <path d="M150 40 C96 60 82 116 108 166"/>
+            <path d="M150 48 C124 70 118 120 140 166"/>
+            <path d="M150 40 C188 56 200 110 176 166"/>
+            <path d="M150 40 C204 60 218 116 192 166"/>
+            <path d="M150 48 C176 70 182 120 160 166"/>
+          </svg>
+        </div>
+        <!-- 05 Technical Consultation / dividers -->
+        <div class="pv-art" data-i="4">
+          <svg viewBox="0 0 300 200">
+            <line class="faint" x1="40" y1="160" x2="260" y2="160"/>
+            <line class="faint" x1="40" y1="160" x2="40" y2="50"/>
+            <circle cx="150" cy="52" r="7"/>
+            <line x1="147" y1="58" x2="108" y2="158"/>
+            <line x1="153" y1="58" x2="192" y2="158"/>
+            <path d="M120 128 Q150 140 180 128"/>
+            <line x1="200" y1="70" x2="252" y2="70" class="faint"/>
+            <line x1="200" y1="84" x2="240" y2="84" class="faint"/>
+          </svg>
+        </div>
+      </div>
+      <div class="pv-cap">
+        <span class="pv-idx" id="pv-idx">01</span>
+        <span id="pv-name">Phinisi</span>
+      </div>
+    </div>
+
+
+    <!-- seam: .s3-tail  (owned by S4) -->
+
+    <!-- ④ FEATURED PROJECTS + PROCESS · dark ───────────────────
+         source: section-4-projects-v2.html  → #projects
+         note: cursor/cursor-dot are page-level, hoist outside #projects -->
+    <div class="s3-tail"></div>
+    <div class="seam-34"></div>
+    <section id="projects" class="s4 ctx-dark">
+      <div class="s4-numeral">04</div>
+      <div class="s4-inner">
+
+        <span class="s4-tag" id="tag">Portofolio Terpilih</span>
+        <div class="s4-headrow">
+          <h2 class="s4-head" id="head">
+            <span class="ln"><span class="wd">Pilihan&nbsp;Proyek</span></span>
+            <span class="ln"><span class="wd out">Eksplorasi&nbsp;Desain</span></span>
+          </h2>
+          <p class="s4-intro" id="intro">Kumpulan pilihan desain kapal, studi konsep, dan proyek konsultansi untuk berbagai kebutuhan maritim premium. Setiap proyek mencerminkan presisi teknis, identitas visual, dan kualitas desain yang fungsional.</p>
+        </div>
+
+        <div class="s4-stage">
+          <div class="s4-grid" id="grid"></div>
+
+          <div class="s4-open" id="open">
+            <div class="open-bar">
+              <button class="open-back" id="backBtn" data-cursor>&larr; Semua Proyek</button>
+              <span class="open-code" id="oCode"></span>
+            </div>
+            <div class="open-body">
+              <div class="open-visual" id="oVisual"></div>
+              <div class="open-info">
+                <span class="open-type" id="oType"></span>
+                <h3 class="open-name" id="oName"></h3>
+                <div class="spec-grid">
+                  <div class="spec"><div class="spec-k">LOA</div><div class="spec-v" id="oLoa"></div></div>
+                  <div class="spec"><div class="spec-k">Kapasitas</div><div class="spec-v" id="oCap"></div></div>
+                  <div class="spec"><div class="spec-k">Status</div><div class="spec-v" id="oStat"></div></div>
+                  <div class="spec"><div class="spec-k">Nilai Proyek</div><div class="spec-v" id="oVal"></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="flow-wrap">
+              <div class="flow-lead">Tahapan Pengerjaan</div>
+              <div class="flow" id="flow"></div>
+              <p class="flow-foot" id="flowFoot"></p>
+            </div>
+            <div class="switcher" id="switcher"></div>
+          </div>
+        </div>
+
+        <a href="#" class="s4-cta" data-cursor>Lihat Seluruh Portofolio
+          <svg width="22" height="10" viewBox="0 0 22 10" fill="none"><path d="M0 5h20M16 1l4 4-4 4" stroke="currentColor" stroke-width="1.4"/></svg>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ⑤ TRUST + CTA · light (owner↔Fahmi dialog, signatures) ─
+         source: section-5-trust-cta_2.html  → #trust-cta
+         "Why Us" absorbed here — no separate section -->
+    <section id="trust-cta" class="trust ctx-light">
+      <div class="watermark" aria-hidden="true">05</div>
+
+      <!-- ============ CONVERSATION ============ -->
+      <!-- PLACEHOLDER: ganti isi dialog dengan percakapan asli owner ↔ Fahmi -->
+      <div class="wrap">
+        <div class="convo">
+          <div class="convo-head">
+            <span class="tag">Percakapan</span>
+            <h2>Bagaimana sebuah visi menjadi kapal.</h2>
+          </div>
+
+          <div class="thread">
+            <div class="turn turn-owner">
+              <span class="spk">Owner Kapal</span>
+              <p>Saya ingin Phinisi yang terasa mewah, tapi karakternya tetap otentik. Bisa keduanya?</p>
+            </div>
+
+            <div class="turn turn-wh">
+              <span class="spk">Wheelhouse</span>
+              <p>Bisa &mdash; dan itu bukan soal memilih salah satu. Kami rancang lambung dan strukturnya secara <em>teknis ketat</em>, lalu karakter Phinisi-nya kami jaga di setiap garis.</p>
+            </div>
+
+            <div class="turn turn-owner">
+              <span class="spk">Owner Kapal</span>
+              <p>Yang saya khawatir, desain bagus di gambar tapi sulit dibangun galangan.</p>
+            </div>
+
+            <div class="turn turn-wh">
+              <span class="spk">Wheelhouse</span>
+              <p>Justru di situ kami berangkat. Setiap keputusan desain kami uji terhadap <em>realita konstruksi di lapangan</em> &mdash; supaya yang Anda lihat benar-benar bisa berlayar.</p>
+            </div>
+          </div>
+
+          <!-- signature: both conversants get a face & name -->
+          <div class="signature">
+            <!-- PLACEHOLDER: identitas owner asli -->
+            <div class="sig sig-owner">
+              <div class="sig-photo"><span>[Foto<br>Owner]</span></div>
+              <div class="sig-meta">
+                <span class="sig-tag">Owner Kapal</span>
+                <div class="sig-name">[Nama Owner]</div>
+                <div class="sig-role">Owner &middot; Panda Liveaboard 57m</div>
+              </div>
+            </div>
+
+            <!-- WH / Fahmi -->
+            <div class="sig sig-wh">
+              <div class="sig-photo"><span>[Foto<br>Direktur]</span></div>
+              <div class="sig-meta">
+                <span class="sig-tag">Wheelhouse</span>
+                <div class="sig-name">Ir. Muhammad Fahmi Kamil, S.T., M.T.</div>
+                <div class="sig-role">Naval Architect &middot; Founder &amp; Principal</div>
+                <div class="sig-chips">
+                  <span class="chip">Unhas 2013</span>
+                  <span class="chip">M.T. 2016</span>
+                  <span class="chip">14+ Tahun</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============ TRUST STRIPS ============ -->
+      <div class="strips">
+
+        <!-- KLIEN — nama asli dari data project -->
+        <div class="strip">
+          <div class="strip-label">Klien<span class="ct">70+ entitas</span></div>
+          <div class="marquee m-left" style="--spd:46s">
+            <div class="track" data-dup>
+              <span>Panda Liveaboard</span><span class="sep">◆</span>
+              <span>Oracle Yacht</span><span class="sep">◆</span>
+              <span>Neomi Cruise</span><span class="sep">◆</span>
+              <span>Indo Seamore</span><span class="sep">◆</span>
+              <span>Pelita Arunika</span><span class="sep">◆</span>
+              <span>Doctor Share</span><span class="sep">◆</span>
+              <span>PT BNM</span><span class="sep">◆</span>
+              <span>Kementerian Perhubungan</span><span class="sep">◆</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- MITRA — PLACEHOLDER: ganti dengan partner asli (klasifikasi/surveyor/dll) -->
+        <div class="strip">
+          <div class="strip-label">Mitra<span class="ct">Kolaborasi</span></div>
+          <div class="marquee m-right" style="--spd:52s">
+            <div class="track" data-dup>
+              <span>[Badan Klasifikasi]</span><span class="sep">◆</span>
+              <span>[Surveyor Independen]</span><span class="sep">◆</span>
+              <span>[Mitra Engineering]</span><span class="sep">◆</span>
+              <span>[Studio Interior]</span><span class="sep">◆</span>
+              <span>[Supplier Material]</span><span class="sep">◆</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- GALANGAN — PLACEHOLDER: ganti dengan nama galangan asli -->
+        <div class="strip">
+          <div class="strip-label">Galangan<span class="ct">Tanah Lemo</span></div>
+          <div class="marquee m-left" style="--spd:40s">
+            <div class="track" data-dup>
+              <span>[Galangan Tanah Lemo]</span><span class="sep">◆</span>
+              <span>[Galangan Bulukumba]</span><span class="sep">◆</span>
+              <span>[Galangan Bira]</span><span class="sep">◆</span>
+              <span>[Galangan Mitra 04]</span><span class="sep">◆</span>
+              <span>[Galangan Mitra 05]</span><span class="sep">◆</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ============ CTA ============ -->
+      <div class="cta">
+        <span class="tag reveal">Mulai</span>
+        <h2 class="reveal">Siap Mewujudkan <span class="gold">Proyek Maritim</span> Anda?</h2>
+        <div class="cta-actions reveal">
+          <a href="#" class="btn btn-primary" data-magnet>
+            <span class="magnet-inner">Jadwalkan Konsultasi <span class="arrow">&rarr;</span></span>
+          </a>
+          <a href="#" class="btn btn-ghost" data-magnet>
+            <span class="magnet-inner">Diskusikan Proyek Anda</span>
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ⑥ FOOTER · dark (nav, kontak, maps, wordmark) ───────────
+       source: section-6-footer_1.html  → #footer -->
+  <footer id="footer" class="footer ctx-dark">
+    <div class="wrap">
+
+      <!-- columns -->
+      <div class="f-cols">
+
+        <div class="reveal">
+          <div class="brand-mark">WHEELHOUSE<span class="dot">.</span></div>
+          <p class="brand-desc">Konsultan naval architecture dan desain kapal premium untuk phinisi, kapal kayu, luxury tourism vessel, dan yacht-style maritime project.</p>
+          <p class="brand-tagline">Dirancang dengan presisi. Dibangun dengan tujuan.</p>
+        </div>
+
+        <div class="reveal">
+          <div class="col-h">Navigasi</div>
+          <nav class="f-nav">
+            <a href="#hero">Beranda</a>
+            <a href="#services">Layanan</a>
+            <a href="#projects">Portofolio</a>
+            <a href="#positioning">Proses</a>
+            <a href="about.html">Tentang</a>
+            <a href="contact.html">Kontak</a>
+          </nav>
+        </div>
+
+        <div class="reveal">
+          <div class="col-h">Studio</div>
+          <div class="f-block">
+            <div class="f-label">Kantor Pusat</div>
+            <div class="f-val">Jl. Andi Djemma No. 6A,<br>Makassar, Sulawesi Selatan</div>
+          </div>
+          <div class="f-block">
+            <div class="f-label">Kantor Cabang</div>
+            <div class="f-val">Tanah Lemo,<br>Bulukumba</div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="col-h">Kontak</div>
+          <div class="f-block">
+            <div class="f-label">Telepon</div>
+            <div class="f-val"><a href="https://wa.me/6285231087087">+62 852 3108 7087</a></div>
+          </div>
+          <div class="f-block">
+            <div class="f-label">Email</div>
+            <div class="f-val"><a href="mailto:wheelhousemarine@consultant.com">wheelhousemarine@consultant.com</a></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- map -->
+      <div class="f-map reveal">
+        <iframe
+          src="https://maps.google.com/maps?q=Jl.%20Andi%20Djemma%20No.%206A%20Makassar&z=15&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Lokasi Wheelhouse Marine Consultant"></iframe>
+        <a class="f-map-link" href="https://www.google.com/maps/search/?api=1&query=Jl.%20Andi%20Djemma%20No.%206A%20Makassar" target="_blank" rel="noopener">Lihat di Google Maps &nearr;</a>
+      </div>
+
+      <!-- big wordmark -->
+      <div class="f-wordmark" aria-hidden="true">WHEELHOUSE</div>
+
+      <!-- bottom bar -->
+      <div class="f-bottom">
+        <div>&copy; <span id="year">2026</span> Wheelhouse Marine Consultant. Hak cipta dilindungi.</div>
+        <div>
+          <a href="https://www.wheelhouse.co.id">www.wheelhouse.co.id</a>
+          <span class="sep">·</span>
+          Makassar, Indonesia
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ── SCRIPTS (single consolidated IIFE, deferred) ── -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>

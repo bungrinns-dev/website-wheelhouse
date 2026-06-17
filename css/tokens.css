@@ -1,0 +1,139 @@
+/* ============================================================
+   WHEELHOUSE MARINE CONSULTANT
+   Design Tokens — css/tokens.css
+   SINGLE SOURCE OF TRUTH for all variables (raw palette + scales).
+   Role tokens (--c-bg/--c-text/...) default to the DARK context here;
+   light sections flip them via .ctx-light in base.css.
+   ============================================================ */
+
+:root {
+
+  /* ── RAW BRAND PALETTE (immutable, named by identity) ── */
+  /* Dark surfaces */
+  --navy:        #0C1017;   /* Dark Hull — primary dark bg */
+  --teak:        #141A24;   /* Teak Dark — card/surface */
+  --panel:       #11161F;   /* Panel — alt dark surface (S4) */
+  --navy-deep:   #081F4E;   /* Deep navy — section seam tone */
+  /* Light surfaces */
+  --paper:       #F5F2EC;   /* Ivory paper — primary light bg */
+  --paper-deep:  #EEE9DD;   /* Paper deep — alt light bg */
+  /* Cobalt family */
+  --cobalt:        #1D5FD4; /* Primary action / links */
+  --cobalt-light:  #4D8BE8;
+  --cobalt-bright: #6FA5F0;
+  --cobalt-deep:   #1648A0;
+  /* Gold family */
+  --gold:        #C9A84C;   /* Bright gold — accents on DARK */
+  --gold-dk:     #B8862A;   /* Dark gold — accents on LIGHT */
+  /* Neutrals */
+  --ivory:       #EEE8D5;   /* Primary text on dark */
+  --sand:        #9A8F7A;   /* Muted text on dark */
+  --ink:         #0C1017;   /* Primary text on light */
+  --ink-sub:     #5A5248;   /* Sub text on light */
+  --ink-muted:   #7A6F62;   /* Muted text on light */
+  /* Lines */
+  --line-dark:   #2A2418;   /* Divider on dark */
+  --line-light:  #D9D3C8;   /* Divider on light */
+  --hair:        rgba(238,232,213,.12); /* hairline on dark */
+  --hair-soft:   rgba(238,232,213,.07);
+
+  /* ── FIXED CONTEXT TOKENS (never flip — referenced literally by sections) ── */
+  /* Light palette family (S3/S4/S5 reference these directly) */
+  --c-light-bg:     var(--paper);
+  --c-light-deep:   var(--paper-deep);
+  --c-light-text:   var(--ink);
+  --c-light-sub:    var(--ink-sub);
+  --c-light-muted:  var(--ink-muted);
+  --c-light-border: var(--line-light);
+  /* Dark palette aliases (S2/S4 reference these directly) */
+  --c-teak:      var(--teak);
+  --c-panel:     var(--panel);
+  --c-navy-deep: var(--navy-deep);
+  --c-ivory:     var(--ivory);
+  --c-sand:      var(--sand);
+  --c-line:      var(--hair);
+  --c-line-soft: var(--hair-soft);
+  /* S2 (helm/positioning) legacy names — unique, mapped to raw */
+  --dark:        var(--navy);
+  --dark-2:      var(--teak);
+  --blue:        var(--cobalt);
+  --blue-deep:   var(--cobalt-deep);
+  --blue-bright: var(--cobalt-light);
+  --accent:      var(--gold);
+  --accent-dk:   var(--gold-dk);
+  --c-accent-dk: var(--gold-dk);
+
+  /* ── ROLE TOKENS — default = DARK context ──
+     (light sections override these in .ctx-light) */
+  --c-bg:        var(--navy);
+  --c-bg-deep:   var(--teak);
+  --c-surface:   var(--teak);
+  --c-text:      var(--ivory);
+  --c-sub:       rgba(238,232,213,.65);
+  --c-muted:     var(--sand);
+  --c-border:    var(--line-dark);
+  --c-accent:    var(--gold);
+  --c-primary:   var(--cobalt);
+  --c-primary-light:  var(--cobalt-light);
+  --c-primary-bright: var(--cobalt-bright);
+
+  /* ── TYPOGRAPHY ── */
+  --font:      'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+  --fw-black:    800;
+
+  /* Type scale */
+  --text-xs:   10px;
+  --text-sm:   13px;
+  --text-base: 15px;
+  --text-lg:   17px;
+  --text-xl:   clamp(22px, 2.5vw, 36px);
+  --text-2xl:  clamp(36px, 4.5vw, 64px);
+  --text-3xl:  clamp(44px, 5.5vw, 80px);
+  --text-hero: clamp(44px, 6.8vw, 96px);
+
+  /* Letter spacing */
+  --ls-tag:   0.18em;
+  --ls-nav:   0.05em;
+  --ls-tight: -0.015em;
+
+  /* ── SPACING ── */
+  --sp-1: 8px;   --sp-2: 16px;  --sp-3: 24px;  --sp-4: 32px;
+  --sp-5: 40px;  --sp-6: 48px;  --sp-8: 64px;  --sp-10: 80px;
+  --sp-14: 112px; --sp-16: 128px;
+
+  /* ── LAYOUT ── */
+  --section-y:  120px;
+  --section-x:  6vw;
+  --max-width:  1320px;   /* unified content width */
+  --max:        1320px;   /* alias — sections that reference var(--max) */
+  --head-h:     118px;    /* fixed nav height — also scroll-padding offset */
+
+  /* ── MOTION ── */
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-std: cubic-bezier(.4, 0, .2, 1);
+  --dur-fast: 0.2s;
+  --dur-mid:  0.5s;
+  --dur-slow: 0.75s;
+
+  /* ── RADIUS ── */
+  --radius-sm: 4px;  --radius-md: 6px;  --radius-lg: 12px;  --radius-full: 9999px;
+
+  /* ── BLUR ── */
+  --blur-sm: 6px;  --blur-md: 14px;
+
+  /* ── Z-INDEX ── */
+  --z-base: 1;  --z-overlay: 10;  --z-nav: 200;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-y: 72px;
+    --section-x: 5vw;
+    --head-h:    72px;
+  }
+}
